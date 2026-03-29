@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gato — Feed</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/feed.css" />
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- ── SIDEBAR ── -->
+    <aside class="sidebar">
+      <div class="sidebar-logo">gat<span>o</span></div>
+
+      <nav>
+        <a href="index.html" class="nav-item active">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </span>
+          Home
+        </a>
+        <a href="explore.html" class="nav-item">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </span>
+          Explore
+        </a>
+        <a href="#" class="nav-item" id="reels-nav">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+          </span>
+          Reels
+        </a>
+        <a href="#" class="nav-item">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          Messages
+          <span class="badge">3</span>
+        </a>
+        <a href="#" class="nav-item">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </span>
+          Activity
+        </a>
+        <a href="profile.html" class="nav-item">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </span>
+          Profile
+        </a>
+        <a href="#" class="nav-item" id="create-nav">
+          <span class="icon">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+          </span>
+          Create
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="profile.html" class="sidebar-user">
+          <div class="avatar">
+            <img src="https://i.pravatar.cc/100?img=12" alt="you" onerror="this.style.background='#1a1a1a';this.style.display='block'">
+          </div>
+          <div class="info">
+            <div class="name">you</div>
+            <div class="handle">@yourhandle</div>
+          </div>
+        </a>
+      </div>
+    </aside>
+
+    <!-- ── MAIN ── -->
+    <main class="main-content">
+      <div class="feed-layout">
+
+        <!-- LEFT: FEED -->
+        <div class="feed-col">
+
+          <!-- Stories -->
+          <div class="stories-section">
+            <div class="stories-scroll">
+
+              <div class="story-item your-story">
+                <div class="story-avatar">
+                  <div class="plus-icon">+</div>
+                </div>
+                <div class="story-label">Your story</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=1" alt="luna">
+                  </div>
+                </div>
+                <div class="story-label">luna_s</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=5" alt="arjun">
+                  </div>
+                </div>
+                <div class="story-label">arjun_r</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=9" alt="mia">
+                  </div>
+                </div>
+                <div class="story-label">mia.w</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar seen">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=15" alt="dev">
+                  </div>
+                </div>
+                <div class="story-label">dev_k</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar seen">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=22" alt="sara">
+                  </div>
+                </div>
+                <div class="story-label">sara.m</div>
+              </div>
+
+              <div class="story-item" onclick="showToast('Watching story...')">
+                <div class="story-avatar">
+                  <div class="story-avatar-inner">
+                    <img src="https://i.pravatar.cc/100?img=33" alt="kai">
+                  </div>
+                </div>
+                <div class="story-label">kai_photo</div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Post 1 -->
+          <article class="post-card" data-id="1">
+            <div class="post-header">
+              <a href="profile.html" class="avatar">
+                <img src="https://i.pravatar.cc/100?img=1" alt="luna_s">
+              </a>
+              <div class="post-meta">
+                <a href="profile.html" class="username">luna_s</a>
+                <div class="location">Tokyo, Japan 🗾</div>
+              </div>
+              <button class="post-options" onclick="showToast('Options coming soon')">···</button>
+            </div>
+
+            <div class="post-image">
+              <div class="image-placeholder">🌸</div>
+            </div>
+
+            <div class="post-actions">
+              <button class="action-btn like-btn" data-post="1">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span class="like-count">1,284</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Comments coming soon')">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>48</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Shared!')">
+                <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <button class="action-btn save-btn" data-post="1">
+                <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+
+            <div class="post-info">
+              <div class="likes-count">1,284 likes</div>
+              <div class="post-caption">
+                <span class="username">luna_s</span>
+                Cherry blossom season is everything ✨ 
+                <span class="hashtag">#tokyo #sakura #springvibes #travel</span>
+              </div>
+              <div class="view-comments" onclick="showToast('View all 48 comments')">View all 48 comments</div>
+              <div class="post-time">2 hours ago</div>
+            </div>
+
+            <div class="comment-input-row">
+              <div class="mini-avatar">
+                <img src="https://i.pravatar.cc/100?img=12" alt="you">
+              </div>
+              <input type="text" placeholder="Add a comment..." />
+              <button class="post-btn" onclick="showToast('Comment posted!')">Post</button>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="post-card" data-id="2">
+            <div class="post-header">
+              <a href="profile.html" class="avatar">
+                <img src="https://i.pravatar.cc/100?img=5" alt="arjun_r">
+              </a>
+              <div class="post-meta">
+                <a href="profile.html" class="username">arjun_r</a>
+                <div class="location">Mumbai, India 🌊</div>
+              </div>
+              <button class="post-options" onclick="showToast('Options coming soon')">···</button>
+            </div>
+
+            <div class="post-image">
+              <div class="image-placeholder">🌊</div>
+            </div>
+
+            <div class="post-actions">
+              <button class="action-btn like-btn liked" data-post="2">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span class="like-count">3,501</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Comments coming soon')">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>127</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Shared!')">
+                <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <button class="action-btn save-btn saved" data-post="2">
+                <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+
+            <div class="post-info">
+              <div class="likes-count">3,501 likes</div>
+              <div class="post-caption">
+                <span class="username">arjun_r</span>
+                Golden hour hits different by the sea 🌅 
+                <span class="hashtag">#mumbai #goldenhour #coastalvibes #photography</span>
+              </div>
+              <div class="view-comments" onclick="showToast('View all 127 comments')">View all 127 comments</div>
+              <div class="post-time">5 hours ago</div>
+            </div>
+
+            <div class="comment-input-row">
+              <div class="mini-avatar">
+                <img src="https://i.pravatar.cc/100?img=12" alt="you">
+              </div>
+              <input type="text" placeholder="Add a comment..." />
+              <button class="post-btn" onclick="showToast('Comment posted!')">Post</button>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="post-card" data-id="3">
+            <div class="post-header">
+              <a href="profile.html" class="avatar">
+                <img src="https://i.pravatar.cc/100?img=9" alt="mia.w">
+              </a>
+              <div class="post-meta">
+                <a href="profile.html" class="username">mia.w</a>
+                <div class="location">Brooklyn, NY</div>
+              </div>
+              <button class="post-options" onclick="showToast('Options coming soon')">···</button>
+            </div>
+
+            <div class="post-image">
+              <div class="image-placeholder">🎨</div>
+            </div>
+
+            <div class="post-actions">
+              <button class="action-btn like-btn" data-post="3">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <span class="like-count">892</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Comments coming soon')">
+                <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span>61</span>
+              </button>
+              <button class="action-btn" onclick="showToast('Shared!')">
+                <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <button class="action-btn save-btn" data-post="3">
+                <svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              </button>
+            </div>
+
+            <div class="post-info">
+              <div class="likes-count">892 likes</div>
+              <div class="post-caption">
+                <span class="username">mia.w</span>
+                New studio, new energy. Painting until 3am is my love language 🎨 
+                <span class="hashtag">#art #studio #painting #artistlife</span>
+              </div>
+              <div class="view-comments" onclick="showToast('View all 61 comments')">View all 61 comments</div>
+              <div class="post-time">Yesterday</div>
+            </div>
+
+            <div class="comment-input-row">
+              <div class="mini-avatar">
+                <img src="https://i.pravatar.cc/100?img=12" alt="you">
+              </div>
+              <input type="text" placeholder="Add a comment..." />
+              <button class="post-btn" onclick="showToast('Comment posted!')">Post</button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- RIGHT PANEL -->
+        <aside class="right-panel">
+          <div class="suggestion-card">
+            <div class="section-title">Suggested for you</div>
+
+            <div class="suggestion-item">
+              <div class="avatar">
+                <img src="https://i.pravatar.cc/100?img=33" alt="kai_photo">
+              </div>
+              <div class="info">
+                <div class="name">kai_photo</div>
+                <div class="reason">Followed by luna_s</div>
+              </div>
+              <button class="follow-btn" onclick="toggleFollow(this)">Follow</button>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="avatar">
+                <img src="https://i.pravatar.cc/100?img=44" alt="zen.art">
+              </div>
+              <div class="info">
+                <div class="name">zen.art</div>
+                <div class="reason">New to Gato</div>
+              </div>
+              <button class="follow-btn" onclick="toggleFollow(this)">Follow</button>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="avatar">
+                <img src="https://i.pravatar.cc/100?img=55" alt="nico.film">
+              </div>
+              <div class="info">
+                <div class="name">nico.film</div>
+                <div class="reason">Followed by arjun_r</div>
+              </div>
+              <button class="follow-btn" onclick="toggleFollow(this)">Follow</button>
+            </div>
+
+            <div class="suggestion-item">
+              <div class="avatar">
+                <img src="https://i.pravatar.cc/100?img=60" alt="priya.cook">
+              </div>
+              <div class="info">
+                <div class="name">priya.cook</div>
+                <div class="reason">Similar interests</div>
+              </div>
+              <button class="follow-btn" onclick="toggleFollow(this)">Follow</button>
+            </div>
+          </div>
+
+          <div class="trends-card">
+            <div class="section-title">Trending</div>
+            <div class="trend-item">
+              <div class="trend-tag">#sakuraseason</div>
+              <div class="trend-count">82.4K posts</div>
+            </div>
+            <div class="trend-item">
+              <div class="trend-tag">#goldenhour</div>
+              <div class="trend-count">241K posts</div>
+            </div>
+            <div class="trend-item">
+              <div class="trend-tag">#streetphotography</div>
+              <div class="trend-count">1.2M posts</div>
+            </div>
+            <div class="trend-item">
+              <div class="trend-tag">#minimalism</div>
+              <div class="trend-count">3.4M posts</div>
+            </div>
+            <div class="trend-item">
+              <div class="trend-tag">#filmphotography</div>
+              <div class="trend-count">560K posts</div>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav">
+    <a href="index.html" class="mobile-nav-item active">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </a>
+    <a href="explore.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      Explore
+    </a>
+    <a href="#" class="mobile-nav-item" onclick="showToast('Create post')">
+      <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+      Create
+    </a>
+    <a href="#" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      Activity
+    </a>
+    <a href="profile.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      Profile
+    </a>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>
